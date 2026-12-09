@@ -1,0 +1,10 @@
+{
+  "description": "Manage products, sales, payments, and reports with an intuitive POS app built for Indonesian retailers and small businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
